@@ -35,7 +35,7 @@ function ism_gf_enviar_a_make( $entry, $form ) {
 	$es_maipu      = ( false !== stripos( $sede_raw, 'maip' ) );
 	$sede_nombre   = $es_maipu ? 'Maipú' : ( '' !== $sede_raw ? $sede_raw : 'Providencia' );
 	$correo_sede   = $es_maipu ? 'secretariamaipu@ismchile.cl' : 'secretaria@ismchile.cl';
-	$whatsapp_sede = $es_maipu ? '+56 9 9005 9968' : '+56 9 7126 6207';
+	$whatsapp_sede = $es_maipu ? '+56 9 3865 9192' : '+56 9 7126 6207';
 
 	// Resolución de URL limpia de PDF 2027 en Biblioteca de Medios WP
 	$base    = 'https://www.ismchile.cl/wp-content/uploads/2026/11/';

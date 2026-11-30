@@ -46,7 +46,7 @@ Auditoría ejecutada sobre el respaldo completo (`28.349` archivos y base de dat
    - **Guardia de privacidad obligatoria:** excluye explícitamente los formularios **`#29` (*Ingreso de denuncias - Ley Karin*)** y **`#30` (*Prueba*)** para que nunca salgan datos confidenciales hacia Make ni Google Sheets.
    - Normaliza `nombre`, `email`, `telefono`, `sede`, `curso`, resuelve `url_pdf`, `correo_sede`, `whatsapp_sede`, `origen` y `fecha`.
 3. **[`plantilla-correo-admision-2027-make.html`](snippets/plantilla-correo-admision-2027-make.html):**
-   - Plantilla maestra HTML responsive para usar en Make.com (SMTP Titan / Brevo) con placeholders `{{nombre}}`, `{{curso}}` y `{{url_pdf}}`, botón directo a WhatsApp Bot 24/7 (`+56 9 5200 6799`), números vigentes de Providencia y Maipú (`+56 9 9005 9968`) y horarios oficiales.
+   - Plantilla maestra HTML responsive para usar en Make.com (SMTP Titan / Brevo) con placeholders `{{nombre}}`, `{{curso}}` y `{{url_pdf}}`, botón directo a WhatsApp Bot 24/7 (`+56 9 5200 6799`), números vigentes de Providencia y Maipú (`+56 9 3865 9192`) y horarios oficiales.
 4. **[`plantilla-correo-admision-2027-gravityforms.html`](snippets/plantilla-correo-admision-2027-gravityforms.html):**
    - Variante lista para notificaciones de Gravity Forms (`{Nombre:7}`, `{form_title}`) por si se requiere respaldo directo en WP en algún formulario puntual.
 
